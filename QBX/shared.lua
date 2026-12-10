@@ -259,6 +259,17 @@ return {
             gbemerus = 'pdm',
             gbcaracaragsx = 'pdm',
             gbdomle = 'pdm',
+            gbascanelli = 'pdm',
+            gbcometst2 = 'pdm',
+            gbfenrir = 'pdm',
+            gbg46 = 'pdm',
+            gbhakumairr = 'pdm',
+            gbmarinara = 'pdm',
+            gbmarinarab = 'pdm',
+            gbmorpheus = 'pdm',
+            gbpatriotev = 'pdm',
+            gbtomahawk = 'pdm',
+            gbzeta = 'pdm',
 
             --- Gabz EMS
             gbemsbisonstx = 'pdm',
