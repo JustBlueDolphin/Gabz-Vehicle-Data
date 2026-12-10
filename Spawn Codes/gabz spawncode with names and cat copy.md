@@ -3,9 +3,11 @@
 | Spawn Code   | Brand       | Name                 | Category | Price    |
 |--------------|-------------|----------------------|----------|---------:|
 | gb811s2      | Pfister     | 811 S2               | Super    | $150,000 |
+| gbascanelli  | Lampadati   | Ascanelli V12        | Super    | $150,000 |
 | gbbanshees   | Bravado     | Banshee S            | Super    | $150,000 |
 | gbemerus     | Progen      | Emerus               | Super    |  $35,000 |
 | gbemerussb1  | Progen      | Emerus SB1           | Super    |  $35,000 |
+| gbg46        | Progen      | G46                  | Super    |  $35,000 |
 | gbcheetahs   | Grotti      | Grotti Cheetah S     | Super    |  $35,000 |
 | gbmeteor     | Pfister     | Meteor               | Super    | $150,000 |
 | gbprospero   | Pegassi     | Prospero             | Super    |  $35,000 |
@@ -25,8 +27,12 @@
 | gbargento2f   | Obey       | Argento 2F         | Sports   |  $35,000 |
 | gbcomets2r    | Pfister    | Comet S2R          | Sports   | $150,000 |
 | gbcomets2rc   | Pfister    | Comet S2RC         | Sports   | $150,000 |
+| gbcometst2    | Pfister    | Comet ST2          | Sports   | $150,000 |
 | gbcyphergts   | Ubermacht  | Cypher GTS         | Sports   | $150,000 |
+| gbfenrir      | Overflod   | Fenrir             | Sports   | $150,000 |
 | gbkisairs     | Karin      | Kisai RS           | Sports   |  $80,000 |
+| gbmarinara    | Grotti     | Marinara           | Sports   |  $35,000 |
+| gbmarinarab   | Grotti     | Marinara Barchetta | Sports   |  $35,000 |
 | gbmilano      | Grotti     | Milano GTS         | Sports   |  $35,000 |
 | gbmochi       | Annis      | Mochi              | Sports   |  $80,000 |
 | gbmogulrs     | Karin      | Mogul RS           | Sports   |  $35,000 |
@@ -47,6 +53,7 @@
 | gbsultanrsx   | Karin      | Sultan RSx         | Sports   | $150,000 |
 | gbtokage2     | Dinka      | Tokage (JDM)       | Sports   | $150,000 |
 | gbtokage      | Dinka      | Tokage (USDM)      | Sports   | $150,000 |
+| gbtomahawk    | Albany     | Tomahawk V-STR     | Sports   | $100,000 |
 | gbvivantgrb   | Bordeaux   | Vivant GrB         | Sports   |  $35,000 |
 | gbzr350       | Annis      | ZR350              | Sports   | $150,000 |
 
@@ -54,20 +61,22 @@
 
 ### Sports Classic
 
-| Spawn Code   | Brand   | Name                  | Category       | Price    |
-|--------------|---------|-----------------------|----------------|---------:|
-| gbcometcl    | Pfister | Comet Classic         | Sports Classic | $150,000 |
-| gbcometclf   | Pfister | Comet Classic Florio  | Sports Classic | $150,000 |
-| gbcomets1t   | Pfister | Comet S1 Turbo        | Sports Classic | $150,000 |
-| gbcomets1tf  | Pfister | Comet S1 Turbo Florio | Sports Classic | $150,000 |
-| gbelegyrh2   | Annis   | Elegy RH2             | Sports Classic | $150,000 |
-| gbkomodagt   | Lampada | Komoda GT             | Sports Classic | $130,000 |
-| gbnexus1     | Dinka   | Nexus                 | Sports Classic | $150,000 |
-| gbraidillon  | Toundra | Raidillon             | Sports Classic | $150,000 |
-| gbsidewinder | Maxwell | Sidewinder            | Sports Classic | $150,000 |
-| gbturismogt  | Grotti  | Turismo 300GT         | Sports Classic | $100,000 |
-| gbturismogts | Grotti  | Turismo 300GT Spider  | Sports Classic | $100,000 |
-| gbmugello    | Grotti  | Turismo Mugello       | Sports Classic | $100,000 |
+| Spawn Code   | Brand     | Name                  | Category       | Price    |
+|--------------|-----------|-----------------------|----------------|---------:|
+| gbcometcl    | Pfister   | Comet Classic         | Sports Classic | $150,000 |
+| gbcometclf   | Pfister   | Comet Classic Florio  | Sports Classic | $150,000 |
+| gbcomets1t   | Pfister   | Comet S1 Turbo        | Sports Classic | $150,000 |
+| gbcomets1tf  | Pfister   | Comet S1 Turbo Florio | Sports Classic | $150,000 |
+| gbelegyrh2   | Annis     | Elegy RH2             | Sports Classic | $150,000 |
+| gbkomodagt   | Lampadati | Komoda GT             | Sports Classic | $130,000 |
+| gbmorpheus   | Ubermacht | Morpheus              | Sports Classic | $150,000 |
+| gbnexus1     | Dinka     | Nexus                 | Sports Classic | $150,000 |
+| gbraidillon  | Toundra   | Raidillon             | Sports Classic | $150,000 |
+| gbsidewinder | Maxwell   | Sidewinder            | Sports Classic | $150,000 |
+| gbturismogt  | Grotti    | Turismo 300GT         | Sports Classic | $100,000 |
+| gbturismogts | Grotti    | Turismo 300GT Spider  | Sports Classic | $100,000 |
+| gbmugello    | Grotti    | Turismo Mugello       | Sports Classic | $100,000 |
+| gbzeta       | Lampadati | Zeta Rallye           | Sports Classic | $130,000 |
 
 ---
 
@@ -104,6 +113,7 @@
 | gbechelon    | BF         | Echelon              | Sedans   | $50,000 |
 | gbechelons   | BF         | Echelon Sportback    | Sedans   | $50,000 |
 | gbeon        | Coil       | Eon                  | Sedans   | $35,000 |
+| gbhakumairr  | Dinka      | Hakumai RR           | Sedans   | $50,000 |
 | gbharmann    | Benefactor | Harmann              | Sedans   | $35,000 |
 | gbhedra      | Vulcar     | Hedra                | Sedans   | $50,000 |
 | gbhedrakombi | Vulcar     | Hedra Kombi          | Sedans   | $50,000 |
@@ -133,6 +143,7 @@
 | gberotiq     | Bollokan | E-Rotiq     | SUV      | $35,000 |
 | gbgresleystx | Bravado  | Gresley STX | SUV      | $50,000 |
 | gbnobile     | Grotti   | Nobile      | SUV      | $50,000 |
+| gbpatriotev  | Mammoth  | Patriot EV  | SUV      | $50,000 |
 | gbscoutgsx   | Vapid    | Scout GSX   | SUV      | $50,000 |
 | gbstarlight  | Vulcar   | Starlight   | SUV      | $50,000 |
 
